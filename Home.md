@@ -7,4 +7,4 @@ v0.1.0 works properly, but has several flaws.
 
 This is adequate for MVP, but is a form of technical debt that should be addressed eventually.
 
-The final version uses [stabby lambdas](http://blog.honeybadger.io/using-lambdas-in-ruby/) to address these issues. The result is more modular code, but only works on v1.9 and may be intimidating to novice programmers, so it may not be an ideal implementation in every context.
+The final version uses [stabby lambdas](http://blog.honeybadger.io/using-lambdas-in-ruby/) to address these issues. The result is more modular code, but only works on v1.9+ and may be intimidating to novice programmers, so it may not be the ideal implementation in every context.
